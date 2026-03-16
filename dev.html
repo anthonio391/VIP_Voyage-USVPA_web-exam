@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>VIP Voyage | L'Équipe</title>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-top">
+        <div class="logo-circle"><img src="logo.jpg" alt="VIP" class="logo"></div>
+        <div class="badge-vip">VIP VOYAGE</div>
+    </div>
+    <ul class="navlink">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="dev.html">L'équipe</a></li>
+    </ul>
+</nav>
+<div class="page-content">
+    <header class="hero" style="background-image: url('dev.jpg') ;">
+         <div class="bonjour">
+            <h1>NOTRE ÉQUIPE</h1>
+            <p>Les passionnés derrière votre projet de voyage.</p>
+        </div>
+    </header>
+    <main class="dev-container">
+        <article class="dev-card">
+            <div class="dev-header">
+                <div class="dev-photo-circle">
+                    <img src="anthonio.jpg" alt="Anthonio">
+                </div>
+                <span class="dev-role">Leader </span>
+            </div>
+            <div class="dev-body">
+                <h3>ANDRIAMIRADO Santatriniaina Anthonio</h3>
+                <p>Architecte principal du site et gestionnaire des systèmes VIP.</p>
+                <div class="dev-rating">
+                </div>
+            </div>
+        </article>
+
+        <article class="dev-card">
+            <div class="dev-header">
+                <div class="dev-photo-circle">
+                    <img src="kanto.jpg" alt="Kanto">
+                </div>
+                <span class="dev-role">Designer</span>
+            </div>
+            <div class="dev-body">
+                <h3>RAKOTONDRAZAKA Faniriana Maeva Kanto Mickaellah </h3>
+                <p>Spécialiste de l'expérience utilisateur et du design visuel.</p>
+                <div class="dev-rating">
+                </div>
+            </div>
+        </article>
+
+        <article class="dev-card">
+            <div class="dev-header">
+                <div class="dev-photo-circle">
+                    <img src="alex.jpg" alt="Alex">
+                </div>
+                <span class="dev-role">Frontend Dev</span>
+            </div>
+            <div class="dev-body">
+                <h3>RAKOTONIRINA Herinasandratra Alexa Fanilo</h3>
+                <p>Expert en intégration responsive et animations fluides.</p>
+                <div class="dev-rating">
+                </div>
+            </div>
+        </article>
+
+<section class="avis">
+    <h3>NOTER NOTRE SITE</h3>
+    <p>Votre avis est précieux pour nous améliorer.</p>
+   
+    <input type="hidden" id="selected-rating" value="0">
+    <textarea id="feedback-text" placeholder="Votre avis sur VIP Voyage..." class="input-field" rows="3"></textarea>
+    <button class="btn-submit" onclick="sendFeedback()">ENVOYER MON AVIS</button>
+</section>
+
+    </main>
+    <footer>
+      <p>&copy; 2026 V.I.P VOYAGE - RÉALISÉ PAR NOTRE ÉQUIPE DE DEV</p>  
+    </footer>
+</div>
+
+</body>
+</html>
